@@ -21,94 +21,195 @@ body{
 }
 
 
-/* ======= DARK ==============*/
-.theme-light,
-.theme-dark {
-    --color:20, 60%;/*两个值一样*/
-    --l:55%; /*最小值50*/
-    --color-primary-lightest: hsl(var(--color),var(--l));
-    --color-primary-light: hsl(var(--color),calc(var(--l) - 7.5%));
-    --color-primary: hsl(var(--color),calc(var(--l) - 8%));
-    --color-primary-dark: hsl(var(--color),calc(var(--l) - 15%));
-    --color-primary-middark: hsl(var(--color),calc(var(--l) - 20%));
-    --color-primary-darkest: hsl(var(--color),calc(var(--l) - 29%));
-    --color-text-dark:hsl(var(--color),calc(var(--l) - 40%));
-    --color-text-darkest:hsl(var(--color),calc(var(--l) - 50%));     
-
-    --background-primary: var(--color-primary-dark);
-    --background-modifier-border: #303030;
-    --background-primary-alt: #171717;
-    --background-secondary: var(--color-primary-dark);
-    --background-secondary-alt: var(--color-primary-dark);
-    --background-modifier-box-shadow: rgba(0, 0, 0, 0.85);
-    --text-accent: var(--color-primary-dark);
-    --text-accent-hover: #2b60af;/*深蓝色*/
-    --text-normal: #000000;
-    --text-muted: #232323;
-    --text-faint: #232323;
-    --text-error: #ff3333;
-    --text-error-hover: #990000;
-    --text-matched: #7dff8f;
-    --text-on-accent: #dcddde;
-    --text-selection: rgba(6, 66, 113, 0.99);
-    --text-highlight-bg: var(--color-primary-lightest);
-    --interactive-normal: #2a2a2a;
-    --interactive-hover: #303030;
-    --interactive-accent: rgb(0, 0, 0);/*浅蓝色*/
-    --interactive-accent-rgb: 32, 171, 233;
-    --interactive-accent-hover: #1da3d6;/*浅蓝色*/
-    --scrollbar-active-thumb-bg: var(--color-primary-darkes);
-    --scrollbar-bg: rgba(255, 255, 255, 0);
-    --scrollbar-thumb-bg: var(--color-primary-dark);
-    --accent-strong: #ec0d0d;
-    --text-title-h1:              #000000;
-    --text-title-h2:              #000000;
-    --text-title-h3:              #000000;
-    --text-title-h4:              #000000;
-    --text-title-h5:              #000000;
-    --text-title-h6:              #000000;
-}
-
-
-/* ======= LIGHT==============*/
-/*
+/* ======= LIGHT ==============*/
 .theme-light {
-    --background-primary: #ffffff;
-    --background-primary-alt: #f0f2f5;
-    --background-secondary: #f2f3f5;
-    --background-secondary-alt: #e3e5e8;
-    --background-accent: #fff;
-    --background-modifier-border: #ddd;
-    --background-modifier-form-field: #fff;
-    --background-modifier-form-field-highlighted: #fff;
-    --background-modifier-box-shadow: rgba(0, 0, 0, 0.1);
-    --background-modifier-success: #A4E7C3;
-    --background-modifier-error: #e68787;
-    --background-modifier-error-rgb: 230, 135, 135;
-    --background-modifier-error-hover: #FF9494;
-    --background-modifier-cover: rgba(0, 0, 0, 0.8);
-    --text-accent: #3e93d8;
-    --text-accent-hover: #2b60af;
-    --text-normal: #dcddde;
-    --text-muted: #999;
-    --text-faint: #666;
-    --text-error: #ff3333;
-    --text-error-hover: #990000;
-    --text-highlight-bg: rgba(240, 255, 82, 0.76);
-    --text-selection: rgba(134, 202, 255, 0.99);
-    --text-on-accent: #f2f2f2;
-    --text-matched: #000000;
-    --interactive-normal: #f2f3f5;
-    --interactive-hover: #e9e9e9;
-    --interactive-accent: rgb(34, 182, 226);
-    --interactive-accent-rgb: 34, 182, 226;
-    --interactive-accent-hover: #1da3d6;
-    --scrollbar-active-thumb-bg: rgb(97, 170, 221);
+    --background-primary: #f4f5f7;
+    --background-primary-alt: #e6e9ed;
+    --background-secondary: #eaedf0;
+    --background-secondary-alt: #dfe3e8;
+    --background-accent: #ffffff;
+    --background-modifier-border: #c5ccd6;
+    --background-modifier-form-field: #ffffff;
+    --background-modifier-form-field-highlighted: #ffffff;
+    --background-modifier-box-shadow: rgba(20, 22, 25, 0.12);
+    --background-modifier-success: #a4e7c3;
+    --background-modifier-error: #b01515;
+    --background-modifier-error-rgb: 176, 21, 21;
+    --background-modifier-error-hover: #7d0d0d;
+    --background-modifier-cover: rgba(20, 22, 25, 0.65);
+
+    --text-normal: #141619;
+    --text-muted: #4a4f57;
+    --text-faint: #595f69;
+    --text-accent: #99360c;
+    --text-accent-hover: #1a4d8f;
+    --text-error: #b01515;
+    --text-error-hover: #7d0d0d;
+    --text-highlight-bg: #fff0a6;
+    --text-selection: rgba(26, 77, 143, 0.22);
+    --text-on-accent: #ffffff;
+    --text-matched: #141619;
+    --accent-strong: #a81919;
+
+    --surface-status-bar: #252930;
+    --text-status-bar: #ffffff;
+    --surface-code: #e6e9ed;
+    --text-code: #9c193b;
+    --surface-hover: #e1e5eb;
+    --surface-hover-strong: #7a2c0a;
+    --mermaid-node-bg: #dfe3e8;
+    --mermaid-done-bg: #d2d8e0;
+
+    --interactive-normal: #eaedf0;
+    --interactive-hover: #e1e5eb;
+    --interactive-accent: #99360c;
+    --interactive-accent-rgb: 153, 54, 12;
+    --interactive-accent-hover: #7a2c0a;
+    --scrollbar-active-thumb-bg: #7a2c0a;
     --scrollbar-bg: rgba(0, 0, 0, 0);
-    --scrollbar-thumb-bg: rgb(0, 0, 0);
-    --accent-strong: #ff3333;
+    --scrollbar-thumb-bg: #c5ccd6;
+
+    --text-title-h1: #141619;
+    --text-title-h2: #141619;
+    --text-title-h3: #141619;
+    --text-title-h4: #141619;
+    --text-title-h5: #141619;
+    --text-title-h6: #141619;
+
+    /* Neutral neumorphic bevel & shadow tokens */
+    --color-primary-lightest: #ffffff;
+    --color-primary-light: #ffffff;
+    --color-primary: rgba(255, 255, 255, 0.85);
+    --color-primary-dark: var(--background-primary);
+    --color-primary-middark: var(--background-secondary);
+    --color-primary-darkest: #cfd5dd;
+    --color-text-dark: var(--text-normal);
+    --color-text-darkest: var(--text-normal);
 }
-*/
+
+/* ======= DARK ==============*/
+.theme-dark {
+    --background-primary: #16181c;
+    --background-primary-alt: #242830;
+    --background-secondary: #1e2127;
+    --background-secondary-alt: #282c34;
+    --background-accent: #242830;
+    --background-modifier-border: #3a404c;
+    --background-modifier-form-field: #1e2127;
+    --background-modifier-form-field-highlighted: #242830;
+    --background-modifier-box-shadow: rgba(0, 0, 0, 0.65);
+    --background-modifier-success: #2c6e49;
+    --background-modifier-error: #ff8585;
+    --background-modifier-error-rgb: 255, 133, 133;
+    --background-modifier-error-hover: #ffb3b3;
+    --background-modifier-cover: rgba(0, 0, 0, 0.8);
+
+    --text-normal: #f0f2f5;
+    --text-muted: #b5bcc7;
+    --text-faint: #9ca4b0;
+    --text-accent: #f59d6e;
+    --text-accent-hover: #7cb8ff;
+    --text-error: #ff8585;
+    --text-error-hover: #ffb3b3;
+    --text-highlight-bg: #4a3b18;
+    --text-selection: rgba(124, 184, 255, 0.28);
+    --text-on-accent: #16181c;
+    --text-matched: #f0f2f5;
+    --accent-strong: #ff8080;
+
+    --surface-status-bar: #0d0f12;
+    --text-status-bar: #f0f2f5;
+    --surface-code: #242830;
+    --text-code: #ff9cb5;
+    --surface-hover: #2c313c;
+    --surface-hover-strong: #f09869;
+    --mermaid-node-bg: #282c34;
+    --mermaid-done-bg: #323844;
+
+    --interactive-normal: #242830;
+    --interactive-hover: #2c313c;
+    --interactive-accent: #f59d6e;
+    --interactive-accent-rgb: 245, 157, 110;
+    --interactive-accent-hover: #f09869;
+    --scrollbar-active-thumb-bg: #f09869;
+    --scrollbar-bg: rgba(255, 255, 255, 0);
+    --scrollbar-thumb-bg: #3a404c;
+
+    --text-title-h1: #f0f2f5;
+    --text-title-h2: #f0f2f5;
+    --text-title-h3: #f0f2f5;
+    --text-title-h4: #f0f2f5;
+    --text-title-h5: #f0f2f5;
+    --text-title-h6: #f0f2f5;
+
+    /* Neutral neumorphic bevel & shadow tokens */
+    --color-primary-lightest: #2f343e;
+    --color-primary-light: #2a2f38;
+    --color-primary: #262b33;
+    --color-primary-dark: var(--background-primary);
+    --color-primary-middark: var(--background-secondary);
+    --color-primary-darkest: #0b0d10;
+    --color-text-dark: var(--text-normal);
+    --color-text-darkest: var(--text-normal);
+}
+
+/* ======= HIGH CONTRAST (OS prefers-contrast: more) ==============*/
+@media (prefers-contrast: more) {
+    .theme-light {
+        --background-primary: #ffffff;
+        --background-primary-alt: #ebedf0;
+        --background-secondary: #f0f2f5;
+        --background-secondary-alt: #e4e7ec;
+        --text-normal: #000000;
+        --text-muted: #2e3238;
+        --text-faint: #3d424a;
+        --text-accent: #7a2606;
+        --text-accent-hover: #0f3a75;
+        --text-error: #8f0e0e;
+        --text-error-hover: #5e0808;
+        --accent-strong: #8a1010;
+        --surface-code: #ebedf0;
+        --text-code: #7d112d;
+        --surface-hover: #d8dde6;
+        --surface-hover-strong: #5e1d04;
+        --mermaid-node-bg: #e4e7ec;
+        --mermaid-done-bg: #d5dbe4;
+        --text-title-h1: #000000;
+        --text-title-h2: #000000;
+        --text-title-h3: #000000;
+        --text-title-h4: #000000;
+        --text-title-h5: #000000;
+        --text-title-h6: #000000;
+    }
+
+    .theme-dark {
+        --background-primary: #0d0f12;
+        --background-primary-alt: #1c2028;
+        --background-secondary: #16181c;
+        --background-secondary-alt: #22262e;
+        --text-normal: #ffffff;
+        --text-muted: #d4dae3;
+        --text-faint: #bec6d4;
+        --text-accent: #ffb68f;
+        --text-accent-hover: #99ccff;
+        --text-error: #ffa3a3;
+        --text-error-hover: #ffd1d1;
+        --accent-strong: #ff9e9e;
+        --surface-code: #1c2028;
+        --text-code: #ffb5c8;
+        --surface-hover: #2d3340;
+        --surface-hover-strong: #ffb68f;
+        --text-on-accent: #0d0f12;
+        --mermaid-node-bg: #22262e;
+        --mermaid-done-bg: #2c323d;
+        --text-title-h1: #ffffff;
+        --text-title-h2: #ffffff;
+        --text-title-h3: #ffffff;
+        --text-title-h4: #ffffff;
+        --text-title-h5: #ffffff;
+        --text-title-h6: #ffffff;
+    }
+}
 
 /* code block remove shadow */
 
@@ -138,7 +239,7 @@ body{
 .tag {
     background-color: var(--text-accent);
     border: none;
-    color: var(--color-text-darkest);
+    color: var(--text-on-accent);
     font-size: 14px;
     padding: 0px 9px 0px;
     text-align: center;
@@ -152,28 +253,21 @@ body{
 }
 
 .tag:hover {
-    background-color: var(--color-primary-darkest);
-    color: #d1c0ff;
+    background-color: var(--surface-hover-strong);
+    color: var(--text-on-accent);
 }
 
-.tag[href^="#链接"]:hover {
-    color: #ac8fff;
-}
-
-.tag[href^="#重要"]:hover {
-    color: #ff9d9d;
-}
-
-.tag[href^="#已完成"]:hover {
-    color: #c3ffae;
-}
-
+.tag[href^="#链接"]:hover,
+.tag[href^="#重要"]:hover,
+.tag[href^="#已完成"]:hover,
 .tag[href^="#待完成"]:hover {
-    color: #8ffff2;
+    background-color: var(--surface-hover-strong);
+    color: var(--text-on-accent);
 }
-.tag:active
-{
-	background-color: var(--color-primary-dark);
+
+.tag:active {
+    background-color: var(--surface-hover);
+    color: var(--text-normal);
     box-shadow:inset 0px 0px 0px var(--color-primary),
     inset 0px 0px 0px var(--color-primary-darkest);
 }
@@ -212,9 +306,8 @@ ul ul::before {
 .markdown-embed-title {
     font-family: sans-serif;
     font-size: 25px;
-    color: var(--color-text-darkest);
-    /*rgb(150,200,255);
-*/
+    color: var(--text-normal);
+    background-color: var(--background-secondary);
     line-height: 35px;
     width: 100%;
     text-align: center;
@@ -224,20 +317,21 @@ ul ul::before {
     6px 2px 12px var(--color-primary-darkest);
 }
 .markdown-embed-title:hover{
-  background-color: var(--color-primary-darkest);
-  color: #c3ffae;
+  background-color: var(--surface-hover-strong);
+  color: var(--text-on-accent);
 }
 .markdown-embed-title:active{
-
+    background-color: var(--surface-hover);
+    color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
 
 .markdown-preview-view .markdown-embed {
-    background-color: var(--color-primary-dark);
+    background-color: var(--background-primary);
     border-radius: 0px;
     border: 0;
-    border-left: 1px solid var(--color-text-darkest);
+    border-left: 1px solid var(--background-modifier-border);
     margin: 0px -20px;
 }
 
@@ -272,7 +366,6 @@ ul ul::before {
 .markdown-preview-view .markdown-embed-content p:first-child {
 	margin-top: 50px;
 }
-}
 svg.link {
     width: 12px;
     height: 12px;
@@ -282,8 +375,14 @@ svg.link {
     top: 10px;
     left: -10px;
     color: var(--accent-strong);
+    background-color: var(--background-primary);
     cursor: pointer;
     position: relative;
+}
+
+.file-embed-link:hover {
+    color: var(--text-accent-hover);
+    background-color: var(--surface-hover);
 }
 
 .internal-embed,
@@ -301,18 +400,20 @@ svg.link {
     left: 0;
     width: 100%;
     height: 40px;
-    background-color: var(--color-primary-dark);
+    background-color: var(--background-secondary);
     display: flex;
     flex-direction: column;
     padding: 5px;
     z-index: var(--layer-popover);
-    border-top: 1px solid var(--background-secondary);
+    border-top: 1px solid var(--background-modifier-border);
 }
 input.document-search-input, input.document-replace-input {
     border: none;
     flex-grow: 1;
     height: 28px;
     margin: 1px 10px;
+    background-color: var(--background-modifier-form-field);
+    color: var(--text-normal);
     box-shadow: -5px -3px 10px var(--color-primary),
     6px 2px 12px var(--color-primary-darkest);
 }
@@ -320,19 +421,19 @@ input.document-search-input, input.document-replace-input {
     height: 26px;
     font-size: 14px;
     padding: 0 6px;
-    color: var(--text-muted);
+    color: var(--text-normal);
     margin: 2px 5px;
-    background-color: var(--color-primary-dark);
+    background-color: var(--background-secondary);
     box-shadow: -5px -3px 10px var(--color-primary),
     6px 2px 12px var(--color-primary-darkest);
 }
 .document-search-button:hover {
-	background-color: var(--color-text-dark);
-	color: #c7254e;
+	background-color: var(--surface-hover-strong);
+	color: var(--text-on-accent);
 }
 .document-search-button:active {
-	background-color: var(--color-primary-dark);
-	color: #c7254e;
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow: 0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -345,8 +446,8 @@ input.document-search-input, input.document-replace-input {
 .modal.mod-settings .vertical-tab-content-container {
     padding: 35px 0px 20px 0;
     height: 70vh;
-    color: transparent;
-    background-color: #ffffff00;
+    color: var(--text-normal);
+    background-color: var(--background-primary);
 }
 
 .workspace-tab-container-before.is-before-active .workspace-tab-header-inner, .workspace-tab-header.is-before-active .workspace-tab-header-inner {
@@ -357,24 +458,29 @@ input.document-search-input, input.document-replace-input {
 
 
 .cm-s-obsidian span.cm-inline-code {
-    color: #c7254e;
+    color: var(--text-code);
     font-size: 90%;
-    background-color: var(--color-text-dark);
+    background-color: var(--surface-code);
     vertical-align: baseline;
 }
 .cm-s-obsidian span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-indented-code):not(.obsidian-search-match-highlight) {
-  background-color: var(--color-text-dark);
+  color: var(--text-code);
+  background-color: var(--surface-code);
   vertical-align: baseline;
-  border-radius: 0px;
-
+  border-radius: 3px;
 }
 
-.markdown-preview-view code{
-	background-color:var(--color-text-dark);
+.markdown-preview-view code {
+	color: var(--text-code);
+	background-color: var(--surface-code);
 }
 
-.external-link{
-	color:var(--color-text-darkest);
+.external-link {
+	color: var(--text-accent);
+}
+
+.external-link:hover {
+	color: var(--text-accent-hover);
 }
 
 
@@ -387,6 +493,7 @@ input.document-search-input, input.document-replace-input {
 }
 .menu {
     background-color: var(--background-primary);
+    color: var(--text-normal);
     border-radius: 4px;
     border: 1px solid var(--background-modifier-border);
     box-shadow: -5px -3px 10px var(--color-primary),
@@ -397,15 +504,17 @@ input.document-search-input, input.document-replace-input {
 }
 
 .menu-item:hover {
-  background-color: var(--color-text-dark);
+  background-color: var(--surface-hover);
+  color: var(--text-normal);
 }
 
 .markdown-preview-view .internal-link {
   text-decoration: underline;
   text-decoration-style: initial;
-  text-decoration-color: #00000000;
+  text-decoration-color: currentColor;
   cursor: pointer;
-  color:var(--color-text-dark);
+  color: var(--text-accent);
+  background-color: var(--background-primary);
   border-radius: 3px;
   box-shadow:-5px -3px 5px var(--color-primary),
     6px 2px 9px var(--color-primary-darkest);
@@ -414,13 +523,14 @@ input.document-search-input, input.document-replace-input {
 }
 .markdown-preview-view .internal-link:hover
 {
-  background-color: var(--color-primary-darkest);
-  color: var(--color-primary-lightest);
+  background-color: var(--surface-hover-strong);
+  color: var(--text-on-accent);
 }
 
 .markdown-preview-view .internal-link:active
 {
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -428,7 +538,6 @@ input.document-search-input, input.document-replace-input {
 .cm-s-obsidian span.cm-link, .cm-s-obsidian span.cm-hmd-internal-link {
     color: var(--text-accent);
     text-decoration: none;
-    color:var(--color-text-dark);
 }
 
 .search-input{
@@ -441,17 +550,17 @@ input.document-search-input, input.document-replace-input {
 }
 
 .search-info-container {
-    color: var(--color-primary);
+    color: var(--text-muted);
     padding: 0 14px;
     font-size: 14px;
     line-height: 1.5;
-    background-color: var(--color-primary);
+    background-color: var(--background-secondary);
 }
 
 input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
-    background: rgba(0, 0, 0, 0);
-    border: 1px solid #30303000;
-    color: #000000;
+    background: var(--background-modifier-form-field);
+    border: 1px solid var(--background-modifier-border);
+    color: var(--text-normal);
     font-family: 'Inter', sans-serif;
     padding: 5px 14px;
     font-size: 16px;
@@ -464,39 +573,44 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 .nav-action-button {
 	border-radius: 5px;
     color: var(--text-muted);
+    background-color: var(--background-secondary);
     cursor: pointer;
     box-shadow:-5px -3px 6px var(--color-primary),
     6px 2px 8px var(--color-primary-darkest);
 }
 .nav-action-button:hover{
-  color: var(--color-primary-lightest);
-  background-color: var(--color-primary-darkest);
+  color: var(--text-on-accent);
+  background-color: var(--surface-hover-strong);
 }
 
 .nav-action-button:active{
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
 
 .workspace-leaf-content[data-type='search'] .nav-action-button.is-active, .workspace-leaf-content[data-type='backlink'] .nav-action-button.is-active {
-    background-color: var(--color-primary-darkest);
+    background-color: var(--surface-hover-strong);
     color: var(--text-on-accent);
 }
 
 .side-dock-ribbon-action {
 	border-radius: 5px;
+    color: var(--text-muted);
+    background-color: var(--background-secondary);
     box-shadow:-5px -3px 6px var(--color-primary),
     6px 2px 8px var(--color-primary-darkest);
 }
 
 .side-dock-ribbon-action:hover{
-  color: var(--color-primary-lightest);
-  background-color: var(--color-primary-darkest);
+  color: var(--text-on-accent);
+  background-color: var(--surface-hover-strong);
 }
 
 .side-dock-ribbon-action:active{
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -506,6 +620,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
     margin: 0 8px;
     cursor: pointer;
     color: var(--text-muted);
+    background-color: var(--background-secondary);
     position: relative;
     padding-bottom: 5px;
     top: 3px;
@@ -516,12 +631,13 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 
 .view-action:hover{
-  color: var(--color-primary-lightest);
-  background-color: var(--color-primary-darkest);
+  color: var(--text-on-accent);
+  background-color: var(--surface-hover-strong);
 }
 
 .view-action:active{
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -530,17 +646,20 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
     height: 100%;
     display: flex;
     border-radius: 5px;
+    color: var(--text-muted);
+    background-color: var(--background-secondary);
     box-shadow:-5px -3px 6px var(--color-primary),
     6px 2px 8px var(--color-primary-darkest);
 }
 .workspace-tab-header-inner:hover{
-  color: var(--color-primary-lightest);
-  background-color: var(--color-primary-darkest);
+  color: var(--text-on-accent);
+  background-color: var(--surface-hover-strong);
 }
 
 .workspace-tab-header-inner:active
 {
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -549,19 +668,20 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
     padding: 10px 6px 4px 6px;
     cursor: pointer;
     color: var(--text-faint);
+    background-color: var(--background-secondary);
     transform: none;
     transition: transform 100ms ease-in-out;
-    cursor: pointer;
     box-shadow:-5px -3px 6px var(--color-primary),
     6px 2px 8px var(--color-primary-darkest);
 }
 .workspace-ribbon-collapse-btn:hover{
-  color: var(--color-primary-lightest);
-  background-color: var(--color-primary-darkest);
+  color: var(--text-on-accent);
+  background-color: var(--surface-hover-strong);
 }
 
 .workspace-ribbon-collapse-btn:active{
-	background-color: var(--color-primary-dark);
+	background-color: var(--surface-hover);
+	color: var(--text-normal);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -697,7 +817,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 
 .workspace-tab-header-container {
     display: flex;
-    background-color: #5a5a5a;
+    background-color: var(--background-secondary-alt);
     height: 36px;
     padding-top: 1px;
 }
@@ -762,7 +882,8 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 
 .nav-file-title,
 .nav-folder-title {
-    background-color: var(--color-primary-dark);
+    background-color: var(--background-secondary);
+    color: var(--text-normal);
     font-size: 12px;
     width: 180px;
     line-height: 14px;
@@ -783,7 +904,8 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
  
 
 .nav-file.is-active > .nav-file-title, .nav-file.is-active > .nav-folder-title, .nav-file.is-active > .nav-folder-collapse-indicator, .nav-folder.is-active > .nav-file-title, .nav-folder.is-active > .nav-folder-title, .nav-folder.is-active > .nav-folder-collapse-indicator {
-    color: #c3ffae;
+    color: var(--text-on-accent);
+    background-color: var(--surface-hover-strong);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 }
@@ -825,7 +947,8 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 /* ===== brings back the selection highlight - thanks Klaas! ==== */
 
 .suggestion-item.is-selected {
-    background-color: var(--text-accent);
+    background-color: var(--surface-hover-strong);
+    color: var(--text-on-accent);
 }
 
 
@@ -949,7 +1072,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 
 .workspace-leaf-resize-handle:hover {
-    background-color: #484848;
+    background-color: var(--text-accent);
 }
 
 
@@ -976,7 +1099,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 
 .search-result-file-title {
     font-size: 14px;
-    color: var(--color-text-darkest);
+    color: var(--text-normal);
     border-radius: 0px;
     border-top: 1px solid var(--background-modifier-border);
     padding: 6px 12px 0px 18px;
@@ -996,7 +1119,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 /*============反link的格式==========*/
 .search-result-file-matched-text {
-    color: var(--color-text-darkest)/*var(--text-matched)*/;
+    color: var(--text-normal);
     background-color: var(--background-secondary-alt);
     box-shadow:-5px -3px 5px var(--color-primary),
     6px 2px 9px var(--color-primary-darkest);
@@ -1008,12 +1131,13 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
     padding-bottom:2.5px;
 }
 .search-result-file-matched-text:hover {
-    color: var(--text-matched) ;
-    background-color: var(--color-primary-darkest);
+    color: var(--text-on-accent);
+    background-color: var(--surface-hover-strong);
 }
 
 .search-result-file-matched-text:active {
-    background-color: var(--background-secondary-alt);
+    color: var(--text-normal);
+    background-color: var(--surface-hover);
     box-shadow:0px 0px 0px var(--color-primary),
     0px 0px 0px var(--color-primary-darkest);
 
@@ -1056,17 +1180,16 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 /*======= flat status bar ====*/
 
 .status-bar {
-    background-color: var(--color-primary-darkest);
-    border-top: 0px solid var(--background-modifier-border);
-    color: var(--color-text-darkest);
+    background-color: var(--surface-status-bar);
+    border-top: 1px solid var(--background-modifier-border);
+    color: var(--text-status-bar);
 }
 
 
 /* ======= graph view ==============*/
 
 .graph-view.color-fill {
-    color: black;
-    /*var(--text-muted)if you want neutral color*/
+    color: var(--text-muted);
 }
 
 .graph-view.color-circle {
@@ -1086,15 +1209,15 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 
 .graph-view.color-line-highlight {
-    color: #000000;
+    color: var(--text-accent);
 }
 
 
 /*==== codemirror line numbers gutter edit mode ====*/
 
 .cm-s-obsidian .CodeMirror-linenumber {
-    color: var(--text-accent);
-    opacity: 0.3;
+    color: var(--text-faint);
+    background-color: var(--background-primary);
     font-size: 14px;
     font-family: Consolas, monospace;
 }
@@ -1204,7 +1327,7 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 
 .label text {
-    fill: var(--background-primary-alt) !important;
+    fill: var(--text-normal) !important;
 }
 
 .node rect,
@@ -1212,9 +1335,9 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 .node ellipse,
 .node polygon,
 .node path {
-    fill: var(--background-modifier-border) !important;
-    stroke: var(--text-normal) !important;
-    stroke-width: 0.5px !important;
+    fill: var(--mermaid-node-bg) !important;
+    stroke: var(--text-accent) !important;
+    stroke-width: 1px !important;
 }
 
 .node .label {
@@ -1249,13 +1372,13 @@ input[type="text"], input[type="email"], input[type="password"], input[type="num
 }
 
 .cluster rect {
-    fill: var(--background-primary-alt) !important;
+    fill: var(--background-secondary) !important;
     stroke: var(--text-faint) !important;
     stroke-width: 1px !important;
 }
 
 .cluster text {
-    fill: var(--background-primary) !important;
+    fill: var(--text-normal) !important;
 }
 
 div.mermaidTooltip {
@@ -1265,6 +1388,7 @@ div.mermaidTooltip {
     padding: 2px !important;
     font-family: Segoe UI, "trebuchet ms", verdana, arial !important;
     font-size: 10px !important;
+    color: var(--text-normal) !important;
     background: var(--background-secondary) !important;
     border: 1px solid var(--text-faint) !important;
     border-radius: 2px !important;
@@ -1277,11 +1401,11 @@ div.mermaidTooltip {
 
 .actor {
     stroke: var(--text-accent) !important;
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
 }
 
 text.actor>tspan {
-    fill: var(--text-muted) !important;
+    fill: var(--text-normal) !important;
     stroke: none !important;
 }
 
@@ -1326,18 +1450,18 @@ text.actor>tspan {
 
 .labelBox {
     stroke: var(--text-accent) !important;
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
 }
 
 .labelText,
 .labelText>tspan {
-    fill: var(--text-muted) !important;
+    fill: var(--text-normal) !important;
     stroke: none !important;
 }
 
 .loopText,
 .loopText>tspan {
-    fill: var(--text-muted) !important;
+    fill: var(--text-normal) !important;
     stroke: none !important;
 }
 
@@ -1349,13 +1473,13 @@ text.actor>tspan {
 }
 
 .note {
-    stroke: var(--text-normal) !important;
-    fill: var(--text-accent) !important;
+    stroke: var(--text-accent) !important;
+    fill: var(--mermaid-node-bg) !important;
 }
 
 .noteText,
 .noteText>tspan {
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--text-normal) !important;
     stroke: none !important;
 }
 
@@ -1493,19 +1617,19 @@ text.actor>tspan {
 
 .taskText.clickable {
     cursor: pointer !important;
-    fill: var(--interactive-accent_hover) !important !important;
+    fill: var(--text-accent-hover) !important;
     font-weight: bold !important;
 }
 
 .taskTextOutsideLeft.clickable {
     cursor: pointer !important;
-    fill: var(--interactive-accent_hover) !important !important;
+    fill: var(--text-accent-hover) !important;
     font-weight: bold !important;
 }
 
 .taskTextOutsideRight.clickable {
     cursor: pointer !important;
-    fill: var(--interactive-accent_hover) !important !important;
+    fill: var(--text-accent-hover) !important;
     font-weight: bold !important;
 }
 
@@ -1523,7 +1647,7 @@ text.actor>tspan {
 .task1,
 .task2,
 .task3 {
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
     stroke: var(--text-muted) !important;
 }
 
@@ -1552,7 +1676,7 @@ text.actor>tspan {
 .activeText1,
 .activeText2,
 .activeText3 {
-    fill: var(--text-normal) !important !important;
+    fill: var(--text-on-accent) !important;
 }
 
 
@@ -1563,7 +1687,7 @@ text.actor>tspan {
 .done2,
 .done3 {
     stroke: var(--text-muted) !important;
-    fill: var(--text-faint) !important;
+    fill: var(--mermaid-done-bg) !important;
     stroke-width: 1 !important;
 }
 
@@ -1571,7 +1695,7 @@ text.actor>tspan {
 .doneText1,
 .doneText2,
 .doneText3 {
-    fill: var(--text-normal) !important !important;
+    fill: var(--text-normal) !important;
 }
 
 
@@ -1582,8 +1706,8 @@ text.actor>tspan {
 .crit2,
 .crit3 {
     stroke: var(--accent-strong) !important;
-    fill: var(--accent-strong) !important;
-    stroke-width: 1!important;
+    fill: var(--mermaid-node-bg) !important;
+    stroke-width: 1.5 !important;
 }
 
 .activeCrit0,
@@ -1600,8 +1724,8 @@ text.actor>tspan {
 .doneCrit2,
 .doneCrit3 {
     stroke: var(--accent-strong) !important;
-    fill: var(--text-muted) !important;
-    stroke-width: 0.5 !important;
+    fill: var(--mermaid-done-bg) !important;
+    stroke-width: 1 !important;
     cursor: pointer !important;
     shape-rendering: crispEdges !important;
 }
@@ -1618,14 +1742,14 @@ text.actor>tspan {
 .doneCritText1,
 .doneCritText2,
 .doneCritText3 {
-    fill: var(--text-normal) !important !important;
+    fill: var(--text-normal) !important;
 }
 
 .activeCritText0,
 .activeCritText1,
 .activeCritText2,
 .activeCritText3 {
-    fill: var(--text-normal) !important !important;
+    fill: var(--text-on-accent) !important;
 }
 
 .titleText {
@@ -1651,7 +1775,7 @@ g.clickable {
 }
 
 g.classGroup rect {
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
     stroke: var(--text-accent) !important;
 }
 
@@ -1663,8 +1787,8 @@ g.classGroup line {
 .classLabel .box {
     stroke: none !important;
     stroke-width: 0 !important;
-    fill: var(--background-secondary-alt) !important;
-    opacity: 0.2 !important;
+    fill: var(--mermaid-node-bg) !important;
+    opacity: 1 !important;
 }
 
 .classLabel .label {
@@ -1756,19 +1880,13 @@ g.stateGroup text {
     font-family: Segoe UI, "trebuchet ms", verdana, arial !important;
 }
 
-g.stateGroup text {
-    fill: var(--text-accent) !important;
-    stroke: none !important;
-    font-size: 10px !important;
-}
-
 g.stateGroup .state-title {
     font-weight: bolder !important;
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--text-normal) !important;
 }
 
 g.stateGroup rect {
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
     stroke: var(--text-accent) !important;
 }
 
@@ -1784,22 +1902,22 @@ g.stateGroup line {
 }
 
 .stateGroup .composit {
-    fill: var(--text-normal) !important;
+    fill: var(--background-primary) !important;
     border-bottom: 1px !important;
 }
 
 .stateGroup .alt-composit {
-    fill: #e0e0e0 !important;
+    fill: var(--background-secondary) !important;
     border-bottom: 1px !important;
 }
 
 .state-note {
-    stroke: var(--text-faint) !important;
-    fill: var(--text-accent) !important;
+    stroke: var(--text-accent) !important;
+    fill: var(--mermaid-node-bg) !important;
 }
 
 .state-note text {
-    fill: black !important;
+    fill: var(--text-normal) !important;
     stroke: none !important;
     font-size: 10px !important;
 }
@@ -1807,24 +1925,24 @@ g.stateGroup line {
 .stateLabel .box {
     stroke: none !important;
     stroke-width: 0 !important;
-    fill: var(--background-secondary-alt) !important;
-    opacity: 0.5 !important;
+    fill: var(--mermaid-node-bg) !important;
+    opacity: 1 !important;
 }
 
 .stateLabel text {
-    fill: black !important;
+    fill: var(--text-normal) !important;
     font-size: 10px !important;
     font-weight: bold !important;
     font-family: Segoe UI, "trebuchet ms", verdana, arial !important;
 }
 
 .node circle.state-start {
-    fill: black !important;
-    stroke: black !important;
+    fill: var(--text-normal) !important;
+    stroke: var(--text-normal) !important;
 }
 
 .node circle.state-end {
-    fill: black !important;
+    fill: var(--text-normal) !important;
     stroke: var(--text-normal) !important;
     stroke-width: 1.5 !important;
 }
@@ -1834,7 +1952,7 @@ g.stateGroup line {
 }
 
 .statediagram-cluster rect {
-    fill: var(--background-secondary-alt) !important;
+    fill: var(--mermaid-node-bg) !important;
     stroke: var(--text-accent) !important;
     stroke-width: 1px !important;
 }
@@ -1854,11 +1972,11 @@ g.stateGroup line {
 }
 
 .statediagram-cluster.statediagram-cluster .inner {
-    fill: var(--text-normal) !important;
+    fill: var(--background-primary) !important;
 }
 
 .statediagram-cluster.statediagram-cluster-alt .inner {
-    fill: #e0e0e0 !important;
+    fill: var(--background-secondary) !important;
 }
 
 .statediagram-cluster .inner {
@@ -1873,7 +1991,7 @@ g.stateGroup line {
 
 .statediagram-state rect.divider {
     stroke-dasharray: 10, 10 !important;
-    fill: #efefef !important;
+    fill: var(--background-secondary) !important;
 }
 
 .note-edge {
@@ -1881,8 +1999,8 @@ g.stateGroup line {
 }
 
 .statediagram-note rect {
-    fill: var(--text-accent) !important;
-    stroke: var(--text-muted) !important;
+    fill: var(--mermaid-node-bg) !important;
+    stroke: var(--text-accent) !important;
     stroke-width: 1px !important;
     rx: 0 !important;
     ry: 0 !important;
@@ -1934,7 +2052,7 @@ g.stateGroup line {
 }
 
 rect {
-    fill: var(--text-accent-hover);
+    fill: var(--mermaid-node-bg);
     fill-opacity: 1;
     stroke: var(--text-normal);
 }
